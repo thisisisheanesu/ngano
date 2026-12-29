@@ -13,12 +13,12 @@
 
 Finding speech data for an African language means reading papers, chasing dead
 links, emailing universities and guessing at licences. ngano does that work once
-and keeps the result in one place: **611 datasets**, **421 languages**,
+and keeps the result in one place: **617 datasets**, **314 indexed language tags**,
 **57 countries**, with a public API, an MCP server, and one loader API in three
 languages that streams any Hugging Face dataset in the catalogue into the same
 row shape.
 
-Everything is public and unauthenticated. No API key, no sign-up, no rate-limit token.
+The catalogue API is public and unauthenticated. Dataset access and training permissions are governed by each publisher; some require approval.
 
 - Site and API: <https://ngano.dev>
 - API base: `https://ngano.dev/api/v1`
@@ -30,16 +30,16 @@ Regenerate all of these with `python scripts/stats.py`.
 
 | | |
 | --- | --- |
-| Datasets catalogued | 611 |
-| Languages indexed | 421 |
+| Datasets catalogued | 617 |
+| Language tags indexed | 314 |
 | African countries covered | 57 of 58 indexed |
 | Pan-African (multi-country) records | 78 |
-| Verified hours of audio | 110,750 |
-| Records with a stated size | 238 |
-| Records loadable from the Hugging Face Hub | 283 |
-| Open access | 441 |
-| Open **and** transcribed | 351 |
-| Commercial use permitted by the licence | 204 |
+| Publisher-stated hours (not unique audio) | 107,855 |
+| Records with a stated size | 231 |
+| Records listed on the Hugging Face Hub | 289 |
+| Open access | 439 |
+| Open **and** transcribed | 349 |
+| Commercial use indicated by catalogue metadata | 207 |
 | Records excluded from hours totals as unverified | 3 |
 
 Hours totals exclude three records whose publishers self-report 20,000 hours or
@@ -188,22 +188,22 @@ in each.
 
 | Region | Datasets | Hours | Languages |
 | --- | ---: | ---: | ---: |
-| West Africa | 208 | 55,251 | 322 |
-| Southern Africa | 135 | 28,033 | 184 |
-| East Africa | 101 | 27,493 | 86 |
-| North Africa | 73 | 16,360 | 147 |
-| Central Africa | 59 | 7,759 | 153 |
-| Horn of Africa | 58 | 17,017 | 203 |
-| Island states | 43 | 3,994 | 73 |
+| West Africa | 209 | 53,661 | 245 |
+| Southern Africa | 137 | 28,013 | 147 |
+| East Africa | 101 | 27,413 | 62 |
+| North Africa | 74 | 16,360 | 130 |
+| Central Africa | 59 | 7,587 | 135 |
+| Horn of Africa | 58 | 17,947 | 187 |
+| Island states | 43 | 3,994 | 65 |
 
-By task: ASR 346, Raw source 85, ASR+TTS 64, TTS 60, Other 57.
-By variety: Indigenous 487, Accented foreign 64, Creole/Pidgin 37, Code-switch 24.
-By access: Open 441, Request 87, Scrape required 47, Paid 37.
-By labelling: Transcribed 454, Unlabelled 118, Unstated 40.
+By task: ASR 346, Raw source 85, ASR+TTS 67, TTS 61, Other 58.
+By variety: Indigenous 492, Accented foreign 64, Creole/Pidgin 37, Code-switch 24.
+By access: Open 439, Request 94, Scrape required 47, Paid 36, Unclear 1.
+By labelling: Transcribed 456, Unlabelled 118, Unstated 43.
 
-The ten most catalogued languages are Hausa (47 datasets), Amharic (44),
-Lingala (44), Swahili (44), French (41), Oromo (35), Yoruba (33), Afrikaans (31),
-Somali (31) and English (30). French and English appear because accented and
+The ten most catalogued languages are Hausa (48 datasets), Amharic (45),
+French (44), Lingala (44), Swahili (44), English (43), Yoruba (36), Oromo (35),
+Afrikaans (32) and isiZulu (32). French and English appear because accented and
 code-switched African varieties of them are in scope.
 
 How the catalogue was built, and what was deliberately left out:
@@ -216,17 +216,20 @@ Read this before you quote a number from ngano in a paper.
 - **The figures are the publishers' figures.** ngano records what each source
   states. It does not download, decode or measure the audio. Where a source
   states nothing, the field is `null` rather than an estimate.
-- **373 of 611 records state no audio quality** and 252 state no licence. That
+- **375 of 617 records state no audio quality** and 253 state no licence. That
   is a fact about the field, not a gap in the catalogue.
-- **Only 238 records state a size at all.** The 110,750 hour total is the sum of
-  those, not the size of African speech data in the world.
+- **Only 231 records state a size at all.** The 107,855 hour total is a sum of
+  included publisher-reported durations, not actual downloaded or deduplicated audio.
+  Clearly identified aliases and selected evaluation aggregates are not counted again.
 - **Three records are excluded from hours totals** as self-reported at 20,000
   hours or more without confirmation. They are marked `unverified_size`.
-- **283 of 611 records are loadable programmatically.** The rest live behind
-  request forms, paywalls, broadcaster archives or scraping. The loader will not
-  scrape anything for you.
+- **289 of 617 records point to the Hugging Face Hub.** Some require explicit
+  access approval or custom terms. Other sources use request forms, paywalls or
+  archives. The loader will not scrape anything for you.
 - **Licence classes are a reading, not legal advice.** Check the source licence
-  before you train on anything, especially for commercial use.
+  before you train on anything, especially for commercial use. Model-training rights,
+  speaker-specific voice-cloning consent, privacy restrictions and evaluation split
+  integrity are separate checks. A catalogue listing is not training authorization.
 - **Language attribution follows the source.** Where a source says "Oromo" and
   means one of several varieties, ngano cannot tell you which.
 - **Coverage is a snapshot.** Corrections and additions are welcome, see
@@ -265,7 +268,6 @@ Works on speech and language models for African languages. ngano grew out of the
 | LinkedIn | [thisisisheanesu](https://www.linkedin.com/in/thisisisheanesu) |
 | X | [thisisisheanesu](https://x.com/thisisisheanesu) |
 | Hugging Face | [thisisisheanesu](https://huggingface.co/thisisisheanesu) |
-| Website | [thisisisheanesu.com](https://thisisisheanesu.com) |
 
 **ngano** is Shona for folk stories, the oral tradition told aloud and later written down.
 

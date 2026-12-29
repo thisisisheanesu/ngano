@@ -547,7 +547,7 @@
   "url": "https://commonvoice.mozilla.org/en/languages",
   "hf_repo": null,
   "year": "2026",
-  "notes": "Largest single open multilingual African speech resource: ~85 African languages in v26.0. Verified per-language total hours: Kinyarwanda 2384, Swahili 1065, Kabyle 694, Luganda 561, Arabic 158, Dholuo 112, Kalenjin 88, Taita 56, Oromo 26, Dagbani 28, Igbo 19, Ibibio 18, Nigerian Pidgin 15, Baatonum 14, Baoule 14, Hausa 13, Aja 13, Yoruba 8, Amharic 3, Afrikaans 1.7, Tswana 4.9, Twi 1.4; plus a large 2024-26 Cameroon/Central-Africa expansion of ~45 languages at roughly 10-19 h each (Basaa, Duala, Ewondo, Ghomala, Medumba, Bafut, Kom, Bamun, Fe'fe', Bulu, Eton, Mundang, Tupuri, Mada, Kwasio, Tunen, Cameroon Pidgin, Chokwe, Luba-Kasai, Hemba, Nyungwe, Koti, Rombo, Tem, Nawdm, Gen, Fang, etc.). Validated hours are typically 60-90% of total; South African languages (Zulu, Xhosa, Venda, Tsonga, Ndebele, Sotho) are near-empty (<5 h).",
+  "notes": "Largest single open multilingual African speech resource: ~85 African languages in v26.0. Verified per-language total hours: Kinyarwanda 2384, Swahili 1065, Kabyle 694, Luganda 561, Arabic 158, Dholuo 112, Kalenjin 88, Taita 56, Oromo 26, Dagbani 28, Igbo 19, Ibibio 18, Nigerian Pidgin 15, Baatonum 14, Baoule 14, Hausa 13, Aja 13, Yoruba 8, Amharic 3, Afrikaans 1.7, Tswana 4.9, Twi 1.4; plus a large 2024-26 Cameroon/Central-Africa expansion of ~45 languages at roughly 10-19 h each (Basaa, Duala, Ewondo, Ghomala, Medumba, Bafut, Kom, Bamun, Fe'fe', Bulu, Eton, Mundang, Tupuri, Mada, Kwasio, Tunen, Cameroon Pidgin, Chokwe, Luba-Kasai, Hemba, Nyungwe, Koti, Rombo, Tem, Nawdm, Gen, Fang, etc.). Validated hours are typically 60-90% of total; South African languages (Zulu, Xhosa, Venda, Tsonga, Ndebele, Sotho) are near-empty (<5 h). Historical v26 snapshot; current v28 Common Voice access terms prohibit cloning/imitating speakers, identifying them and rehosting or resharing recordings. Treat current releases as ASR-only unless separately authorized.",
   "unverified_size": false,
   "language_tags": [
    "kin",
@@ -1494,8 +1494,8 @@
   "regions": [
    "West Africa"
   ],
-  "hours": "~2400",
-  "hours_num": 2400.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": null,
   "recording_type": "spontaneous",
   "quality": "Unstated",
@@ -1509,7 +1509,7 @@
   "url": "https://research.google/blog/waxal-a-large-scale-open-resource-for-african-language-speech-technology/",
   "hf_repo": null,
   "year": "2026",
-  "notes": "Official announcement with the collection methodology (image-prompted elicitation, 50+ topics) and the partner list including University of Ghana (8 languages).",
+  "notes": "Official announcement with the collection methodology (image-prompted elicitation, 50+ topics) and the partner list including University of Ghana (8 languages). Historical report of the WAXAL family; duration is not additional to the canonical WaxalNLP v3 release.",
   "unverified_size": false,
   "language_tags": [
    "hau",
@@ -2176,70 +2176,99 @@
   "task": "ASR+TTS",
   "variety": "Indigenous",
   "languages": [
-   "Wolof",
-   "Fula",
-   "Hausa",
-   "Igbo",
-   "Yoruba",
+   "Acholi",
+   "Luganda",
+   "Masaaba",
+   "Runyankole",
+   "Lusoga",
    "Akan",
    "Ewe",
-   "Fante",
+   "Dagbani",
+   "Dagaare",
+   "Ikposo",
+   "Fula",
+   "Lingala",
+   "Shona",
+   "Malagasy",
    "Amharic",
    "Oromo",
+   "Sidama",
    "Tigrinya",
-   "Sidamo",
    "Wolaytta",
-   "Somali",
-   "Shona",
-   "Lingala",
-   "Luganda",
    "Swahili",
+   "Fante",
+   "Twi",
+   "Baoulé",
+   "Igbo",
+   "Hausa",
+   "Yoruba",
+   "Nigerian Pidgin",
    "Kikuyu",
-   "Luo",
-   "Malagasy",
-   "Fulfulde",
-   "Nigerian Pidgin"
+   "Dholuo (Luo)",
+   "Pular"
   ],
   "languages_clean": [
-   "Wolof",
-   "Fula",
-   "Hausa",
-   "Igbo",
-   "Yoruba",
+   "Acoli",
+   "Luganda",
+   "Runyankole",
+   "Lusoga",
    "Akan",
    "Ewe",
-   "Fante",
+   "Dagbani",
+   "Dagaare",
+   "Ikposo",
+   "Fula",
+   "Lingala",
+   "Shona",
+   "Malagasy",
    "Amharic",
    "Oromo",
-   "Tigrinya",
    "Sidama",
+   "Tigrinya",
    "Wolaytta",
-   "Somali",
-   "Shona",
-   "Lingala",
-   "Luganda",
    "Swahili",
+   "Fante",
+   "Twi",
+   "Baoule",
+   "Igbo",
+   "Hausa",
+   "Yoruba",
+   "Nigerian Pidgin",
    "Kikuyu",
    "Dholuo",
-   "Malagasy",
-   "Nigerian Pidgin"
+   "Pular"
   ],
   "iso": [
-   "wol",
-   "ful",
-   "hau",
-   "ibo",
-   "yor",
+   "ach",
+   "lug",
+   "myx",
+   "nyn",
+   "xog",
    "aka",
    "ewe",
-   "fat",
+   "dag",
+   "dga",
+   "kpo",
+   "ful",
+   "lin",
+   "sna",
+   "mlg",
    "amh",
-   "gaz",
-   "tir",
+   "orm",
    "sid",
+   "tir",
    "wal",
-   "som",
-   "sna"
+   "swh",
+   "fat",
+   "twi",
+   "bci",
+   "ibo",
+   "hau",
+   "yor",
+   "pcm",
+   "kik",
+   "luo",
+   "fuf"
   ],
   "countries": [
    "Pan-African",
@@ -2263,70 +2292,84 @@
    "Southern Africa",
    "West Africa"
   ],
-  "hours": "~1250 ASR + ~235 TTS",
-  "hours_num": 1250.0,
+  "hours": "2,122.44 ASR + 57.23 TTS (v3; mixed subsets)",
+  "hours_num": 2179.67,
   "speakers": null,
-  "recording_type": "spontaneous",
+  "recording_type": "mixed",
   "quality": "Studio (44.1–48 kHz)",
   "labelled": "Transcribed",
   "domain": "Read / prompted",
-  "licence": "CC-BY-4.0",
-  "licence_class": "Attribution (CC-BY)",
+  "licence": "CC-BY-4.0 / CC-BY-SA-4.0 (provider-specific)",
+  "licence_class": "Attribution + ShareAlike",
   "commercial": "Yes",
   "access": "Open",
   "host": "HuggingFace",
   "url": "https://huggingface.co/datasets/google/WaxalNLP",
   "hf_repo": "google/WaxalNLP",
   "year": "2026",
-  "notes": "Largest new open African speech release (21-27 languages depending on count, ~1.25k transcribed ASR hours + studio TTS); collected by African institutions via picture-description prompts, so natural and code-switched. West African coverage includes Fula and Hausa; check per-language configs.",
+  "notes": "Version 3.0.0 (December 2026): 421,498 ASR utterances in 19 languages; 19,040 TTS utterances across 15 active configurations. Uses v3 audited manifests over the original audio; v1/v2 are not additive. ASR v3 has no speaker/audio leakage. TTS quarantines Bambara, Fula, Wolof; cleaned Pular included. Baoulé uses bci (source bau), Lusoga xog (source sog). Canonical Yoruba training uses diacritized shard only. Ghana provider CC BY, other providers CC BY-SA. Verify per-provider terms and synthesis consent. Language list is union of active ASR/TTS varieties.",
   "unverified_size": false,
   "language_tags": [
-   "wol",
-   "ful",
-   "hau",
-   "ibo",
-   "yor",
+   "ach",
+   "lug",
+   "nyn",
+   "xog",
    "aka",
    "ewe",
-   "fat",
+   "dag",
+   "dga",
+   "kpo",
+   "ful",
+   "lin",
+   "sna",
+   "plt",
    "amh",
    "gaz",
-   "tir",
    "sid",
+   "tir",
    "wal",
-   "som",
-   "sna",
-   "lin",
-   "lug",
    "swh",
+   "fat",
+   "twi",
+   "bci",
+   "ibo",
+   "hau",
+   "yor",
+   "pcm",
    "kik",
    "luo",
-   "plt",
-   "pcm"
+   "fuf"
   ],
   "language_codes": [
-   "wol",
-   "ful",
-   "hau",
-   "ibo",
-   "yor",
+   "ach",
+   "lug",
+   "nyn",
+   "xog",
    "aka",
    "ewe",
-   "fat",
+   "dag",
+   "dga",
+   "kpo",
+   "ful",
+   "lin",
+   "sna",
+   "plt",
    "amh",
    "gaz",
-   "tir",
    "sid",
+   "tir",
    "wal",
-   "som",
-   "sna",
-   "lin",
-   "lug",
    "swh",
+   "fat",
+   "twi",
+   "bci",
+   "ibo",
+   "hau",
+   "yor",
+   "pcm",
    "kik",
    "luo",
-   "plt",
-   "pcm"
+   "fuf"
   ]
  },
  {
@@ -2353,8 +2396,8 @@
   "regions": [
    "Southern Africa"
   ],
-  "hours": "1250",
-  "hours_num": 1250.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": "72",
   "recording_type": "mixed",
   "quality": "Unstated",
@@ -2368,7 +2411,7 @@
   "url": "https://arxiv.org/html/2602.02734",
   "hf_repo": null,
   "year": "2026",
-  "notes": "Paper documenting WAXAL collection (Jan 2021-Mar 2024), per-language splits and the 72-speaker community TTS recording protocol.",
+  "notes": "Paper documenting WAXAL collection (Jan 2021-Mar 2024), per-language splits and the 72-speaker community TTS recording protocol. Historical report of the WAXAL family; duration is not additional to the canonical WaxalNLP v3 release.",
   "unverified_size": false,
   "language_tags": [
    "sna"
@@ -4439,8 +4482,8 @@
   ],
   "country_codes": [],
   "regions": [],
-  "hours": "~251",
-  "hours_num": 251.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": null,
   "recording_type": "spontaneous",
   "quality": "Unstated",
@@ -4449,12 +4492,12 @@
   "licence": "CC-BY-4.0",
   "licence_class": "Attribution (CC-BY)",
   "commercial": "Yes",
-  "access": "Open",
+  "access": "Request",
   "host": "HuggingFace",
   "url": "https://huggingface.co/datasets/intronhealth/afrivox-v2",
   "hf_repo": "intronhealth/afrivox-v2",
   "year": "2026",
-  "notes": "Aggregated 'in-the-wild' spontaneous ASR benchmark over 24 African languages, ~251 h from three sources (AFN ~100 h, Waxal ~69.5 h, AfriVox v1 ~81.5 h), annotated across 10 deployment domains. CC-BY-4.0 and unscripted, which makes it unusually useful for realistic evaluation. Intron also publishes afrivox-transcribe, afrivox-translate and NigBench-MAMAI-Speech-QA.",
+  "notes": "Publisher reports roughly 251 hours in 24 languages, pooled from Africa Next Voices (~100 h), WAXAL (~69.5 h), and AfriVox v1 (~81.5 h). Gated and explicitly intended for evaluation, not training. Constituent recordings are not extra unique training hours. Protect their held-out utterances.",
   "unverified_size": false,
   "language_tags": [
    "pcm",
@@ -6415,8 +6458,8 @@
    "Central Africa",
    "West Africa"
   ],
-  "hours": "up to 80 per language (~480 aligned)",
-  "hours_num": 80.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": "1 per language",
   "recording_type": "studio-TTS",
   "quality": "Studio (44.1–48 kHz)",
@@ -6430,7 +6473,7 @@
   "url": "https://www.openslr.org/129/",
   "hf_repo": null,
   "year": "2022",
-  "notes": "Highest-quality open African TTS corpus: single-speaker, studio, 48 kHz, verse-aligned, commercial-friendly licence. Six aligned languages plus four further unaligned languages. Produced by Biblica/Open.Bible with Masakhane and CMU collaborators (Interspeech 2022).",
+  "notes": "Highest-quality open African TTS corpus: single-speaker, studio, 48 kHz, verse-aligned, commercial-friendly licence. Six aligned languages plus four further unaligned languages. Produced by Biblica/Open.Bible with Masakhane and CMU collaborators (Interspeech 2022). Publisher reports up to 80 hours per aligned language (six); ten-language unaligned audio is separate. Underlying recording and text permissions, including any speaker-specific synthetic voice, require independent clearance.",
   "unverified_size": false,
   "language_tags": [
    "twi",
@@ -6487,8 +6530,8 @@
    "Central Africa",
    "East Africa"
   ],
-  "hours": "~80",
-  "hours_num": 80.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": "1",
   "recording_type": "studio-TTS",
   "quality": "Studio (44.1–48 kHz)",
@@ -6502,7 +6545,7 @@
   "url": "https://masakhane-io.github.io/bibleTTS/",
   "hf_repo": null,
   "year": "2022",
-  "notes": "Project site with per-language download links and alignment recipes; Lingala is one of six aligned languages.",
+  "notes": "Project site with per-language download links and alignment recipes; Lingala is one of six aligned languages. Same BibleTTS release as OpenSLR SLR129; not additional audio.",
   "unverified_size": false,
   "language_tags": [
    "lin",
@@ -7220,7 +7263,7 @@
   "url": "https://repo.sadilar.org/handle/20.500.12185/275",
   "hf_repo": null,
   "year": "2014",
-  "notes": "Core NCHLT wideband read-speech corpus (~56 h 'clean' per language) with orthographic transcriptions and an 8-speaker test set; the single most important open ASR resource for this language.",
+  "notes": "Core NCHLT wideband read-speech corpus (~56 h 'clean' per language) with orthographic transcriptions and an 8-speaker test set; the single most important open ASR resource for this language. 210 speakers, 56 h, prompted smartphone recordings, 16 kHz, 8 held-out test speakers; not conversational and no verified speaker-specific cloning consent.",
   "unverified_size": false,
   "language_tags": [
    "zul"
@@ -8457,7 +8500,7 @@
  {
   "id": "naijas2st",
   "name": "NaijaS2ST",
-  "task": "ASR",
+  "task": "ASR+TTS",
   "variety": "Accented foreign",
   "languages": [
    "English (Nigerian)",
@@ -8489,22 +8532,22 @@
   "regions": [
    "West Africa"
   ],
-  "hours": "40+ per language",
-  "hours_num": 40.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": null,
   "recording_type": "read",
   "quality": "Unstated",
   "labelled": "Transcribed",
   "domain": "General / unstated",
-  "licence": "CC-BY-4.0",
+  "licence": "CC-BY-4.0 except specified source components",
   "licence_class": "Attribution (CC-BY)",
   "commercial": "Yes",
   "access": "Open",
-  "host": "arXiv / HuggingFace",
-  "url": "https://arxiv.org/html/2604.16287",
-  "hf_repo": null,
+  "host": "HuggingFace",
+  "url": "https://huggingface.co/datasets/McGill-NLP/NaijaS2ST",
+  "hf_repo": "McGill-NLP/NaijaS2ST",
   "year": "2026",
-  "notes": "Multi-accent parallel speech benchmark for speech-to-speech/speech-to-text translation covering Nigerian Pidgin plus Nigerian- and British-accented English; ~24-61h per language after QC.",
+  "notes": "Parallel speech-to-speech and speech-to-text translation corpus for four Nigerian languages (Hausa, Igbo, Yoruba, Nigerian Pidgin) paired with English. Publisher reports over 40 hours per language; 73,480 records, 85.3 GB release. Do not treat parallel hours as independent monolingual audio; preserve IWSLT overlap and evaluation partitions. Check component licenses and speaker consent.",
   "unverified_size": false,
   "language_tags": [
    "eng-NG",
@@ -11020,7 +11063,7 @@
   "url": "https://huggingface.co/datasets/google/fleurs",
   "hf_repo": "google/fleurs",
   "year": "2022",
-  "notes": "102-language n-way parallel read corpus built on FLORES-101 text; ~10 h train + dev/test per language. The de facto evaluation set for African languages in Whisper, MMS, SeamlessM4T and USM papers. Small per-language volume means it is an eval set, not a training corpus.",
+  "notes": "102-language n-way parallel read corpus built on FLORES-101 text; ~10 h train + dev/test per language. The de facto evaluation set for African languages in Whisper, MMS, SeamlessM4T and USM papers. Small per-language volume means it is an eval set, not a training corpus. Retain speaker-disjoint validation and test splits. Pinned source revision 70bb2e84b976b7e960aa89f1c648e09c59f894dd. No verified identity-cloning consent.",
   "unverified_size": false,
   "language_tags": [
    "afr",
@@ -11150,8 +11193,8 @@
   ],
   "country_codes": [],
   "regions": [],
-  "hours": "~12 per language (~250 for the African subset)",
-  "hours_num": 12.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": null,
   "recording_type": "read",
   "quality": "Unstated",
@@ -11165,7 +11208,7 @@
   "url": "https://huggingface.co/datasets/google/fleurs-r",
   "hf_repo": "google/fleurs-r",
   "year": "2024",
-  "notes": "Speech-restored (Miipher) version of all 102 FLEURS languages, explicitly released to make FLEURS usable for TTS/speech generation in low-resource languages. Same African language list as FLEURS; audio quality substantially improved over the originals.",
+  "notes": "Speech-restored (Miipher) version of all 102 FLEURS languages, explicitly released to make FLEURS usable for TTS/speech generation in low-resource languages. Same African language list as FLEURS; audio quality substantially improved over the originals. Restored FLEURS audio; not additional recording hours. Preserve source evaluation splits.",
   "unverified_size": false,
   "language_tags": [
    "afr",
@@ -11238,8 +11281,8 @@
   "regions": [
    "Central Africa"
   ],
-  "hours": "~12",
-  "hours_num": 12.0,
+  "hours": null,
+  "hours_num": null,
   "speakers": null,
   "recording_type": "read",
   "quality": "Unstated",
@@ -11253,7 +11296,7 @@
   "url": "https://huggingface.co/datasets/google/xtreme_s",
   "hf_repo": "google/xtreme_s",
   "year": "2022",
-  "notes": "Benchmark wrapper exposing FLEURS Lingala for ASR, speech translation, LID and retrieval tasks.",
+  "notes": "Benchmark wrapper exposing FLEURS Lingala for ASR, speech translation, LID and retrieval tasks. This is a FLEURS subset, not an additional set of independently acquired speech recordings.",
   "unverified_size": false,
   "language_tags": [
    "lin"
@@ -12470,7 +12513,7 @@
   "url": "https://huggingface.co/datasets/intronhealth/afrispeech-dialog",
   "hf_repo": "intronhealth/afrispeech-dialog",
   "year": "2025",
-  "notes": "50 two-speaker dialogues (20 simulated doctor-patient, 30 general) = 2.07 h medical + 4.93 h general, with timestamped transcripts and speaker labels. Designed for long-form ASR and speaker diarisation evaluation on African-accented English - a gap AfriSpeech-200 (read speech) does not cover.",
+  "notes": "50 two-speaker dialogues (20 simulated doctor-patient, 30 general) = 2.07 h medical + 4.93 h general, with timestamped transcripts and speaker labels. Designed for long-form ASR and speaker diarisation evaluation on African-accented English - a gap AfriSpeech-200 (read speech) does not cover. Dialog release has 49 records, English, CC BY-NC-SA, and potentially sensitive clinical content. Do not use for commercial model training; check overlap with the earlier AfriSpeech-Dialog catalogue entry.",
   "unverified_size": false,
   "language_tags": [
    "eng"
@@ -33043,12 +33086,7 @@
    "Lugbara",
    "Ateso",
    "Runyankole",
-   "Swahili",
-   "Igbo",
-   "Rutooro",
-   "Lusoga",
-   "Runyoro-Rutooro",
-   "English (Ugandan)"
+   "Swahili"
   ],
   "languages_clean": [
    "English",
@@ -33057,12 +33095,7 @@
    "Lugbara",
    "Ateso",
    "Runyankole",
-   "Swahili",
-   "Igbo",
-   "Rutooro",
-   "Lusoga",
-   "Runyoro",
-   "English (Uganda)"
+   "Swahili"
   ],
   "iso": [
    "eng",
@@ -33071,26 +33104,16 @@
    "lgg",
    "teo",
    "nyn",
-   "swh",
-   "ibo",
-   "ttj",
-   "xog"
+   "swh"
   ],
   "countries": [
-   "Uganda",
-   "Kenya",
-   "Tanzania",
-   "Nigeria"
+   "Uganda"
   ],
   "country_codes": [
-   "UG",
-   "KE",
-   "TZ",
-   "NG"
+   "UG"
   ],
   "regions": [
-   "East Africa",
-   "West Africa"
+   "East Africa"
   ],
   "hours": null,
   "hours_num": null,
@@ -33102,12 +33125,12 @@
   "licence": "CC-BY-SA-4.0",
   "licence_class": "Attribution + ShareAlike",
   "commercial": "Yes",
-  "access": "Open",
+  "access": "Request",
   "host": "HuggingFace",
   "url": "https://huggingface.co/datasets/Sunbird/salt",
   "hf_repo": "Sunbird/salt",
   "year": "2022",
-  "notes": "25,000 parallel sentences on locally relevant topics (agriculture, health, society) across 10 languages, of which ~5,000 have multi-speaker and studio speech recordings - so it supports ASR, TTS, MT and speech translation. Overlaps the East Africa cluster; listed here because it is the anchor multilingual Ugandan resource. Sunbird also publishes urban-noise-uganda-61k (61k labelled urban sound clips from Kampala/Entebbe, the first large African urban-sound dataset).",
+  "notes": "Core SALT parallel speech package: seven languages including English; about 5,000 parallel prompts voiced using multi-speaker and studio recording methods (Swahili studio). Hugging Face requires accepting access conditions. Parallel speech is useful for translation research, but is not a conversational or identity-cloning corpus. Verify source terms and overlap with documentation releases.",
   "unverified_size": false,
   "language_tags": [
    "eng",
@@ -33116,12 +33139,7 @@
    "lgg",
    "teo",
    "nyn",
-   "swh",
-   "ibo",
-   "ttj",
-   "xog",
-   "nyo",
-   "eng-UG"
+   "swh"
   ],
   "language_codes": [
    "eng",
@@ -33130,11 +33148,7 @@
    "lgg",
    "teo",
    "nyn",
-   "swh",
-   "ibo",
-   "ttj",
-   "xog",
-   "nyo"
+   "swh"
   ]
  },
  {
@@ -35394,6 +35408,360 @@
    "eng",
    "sna",
    "nde"
+  ]
+ },
+ {
+  "id": "basis-click-speech",
+  "name": "Basis Click Speech",
+  "task": "ASR+TTS",
+  "variety": "Indigenous",
+  "languages": [
+   "Zulu",
+   "Xhosa",
+   "Swati",
+   "Northern Ndebele",
+   "Khoekhoegowab"
+  ],
+  "languages_clean": [
+   "isiZulu",
+   "isiXhosa",
+   "siSwati",
+   "Northern Ndebele",
+   "Khoekhoegowab"
+  ],
+  "iso": [
+   "zul",
+   "xho",
+   "ssw",
+   "nde",
+   "naq"
+  ],
+  "countries": [
+   "South Africa",
+   "Eswatini",
+   "Zimbabwe",
+   "Namibia"
+  ],
+  "country_codes": [
+   "ZA",
+   "SZ",
+   "ZW",
+   "NA"
+  ],
+  "regions": [
+   "Southern Africa"
+  ],
+  "hours": "300.70 total across five languages",
+  "hours_num": 300.7,
+  "speakers": null,
+  "recording_type": "mixed",
+  "quality": "Studio (44.1–48 kHz)",
+  "labelled": "Unstated",
+  "domain": "Conversational",
+  "licence": "Basis Data License 1.0 (custom)",
+  "licence_class": "Other",
+  "commercial": "Yes",
+  "access": "Request",
+  "host": "HuggingFace",
+  "url": "https://huggingface.co/datasets/basis-ai/basis-click-speech",
+  "hf_repo": "basis-ai/basis-click-speech",
+  "year": "2026",
+  "notes": "Publisher hours: Zulu 113.61 (78.57 conversational); Xhosa 94.22, Swati 43.96, Zimbabwe Ndebele 30.44, Khoekhoegowab 18.48. Conversation tracks, elicited expressive lines and reading. No human-validated transcripts; review script alignment or annotate turns. Custom gated license allows commercial model training subject to its terms, prohibits identifying/impersonating specific individuals and source redistribution. Not open-source data or cleared for corpus-speaker cloning.",
+  "unverified_size": false,
+  "language_tags": [
+   "zul",
+   "xho",
+   "ssw",
+   "nde",
+   "naq"
+  ],
+  "language_codes": [
+   "zul",
+   "xho",
+   "ssw",
+   "nde",
+   "naq"
+  ]
+ },
+ {
+  "id": "basis-global-emotions",
+  "name": "Basis Global Emotions (African-language portions)",
+  "task": "TTS",
+  "variety": "Indigenous",
+  "languages": [
+   "Zulu",
+   "Afrikaans",
+   "Akan",
+   "Amharic"
+  ],
+  "languages_clean": [
+   "isiZulu",
+   "Afrikaans",
+   "Akan",
+   "Amharic"
+  ],
+  "iso": [
+   "zul",
+   "afr",
+   "aka",
+   "amh"
+  ],
+  "countries": [
+   "Pan-African"
+  ],
+  "country_codes": [],
+  "regions": [],
+  "hours": null,
+  "hours_num": null,
+  "speakers": null,
+  "recording_type": "mixed",
+  "quality": "Studio (44.1–48 kHz)",
+  "labelled": "Unstated",
+  "domain": "Read / prompted",
+  "licence": "Basis Data License 1.0 (custom)",
+  "licence_class": "Other",
+  "commercial": "Yes",
+  "access": "Request",
+  "host": "HuggingFace",
+  "url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+  "hf_repo": "basis-ai/basis-global-emotions",
+  "year": "2026",
+  "notes": "Global release has 525.17 hours across 108 locales; Zulu accounts for 6.71 hours. African-language subset duration not verified. Elicited expressive recordings; no human-validated transcripts in this release. Custom gated license permits compliant commercial model training but bars specific-person impersonation and source redistribution. Check locales and overlap before counting hours. Catalogue language list is partial.",
+  "unverified_size": false,
+  "language_tags": [
+   "zul",
+   "afr",
+   "aka",
+   "amh"
+  ],
+  "language_codes": [
+   "zul",
+   "afr",
+   "aka",
+   "amh"
+  ]
+ },
+ {
+  "id": "basis-conversations-1500",
+  "name": "Basis Conversations 1500 (African-language portions)",
+  "task": "Other",
+  "variety": "Indigenous",
+  "languages": [
+   "Zulu",
+   "Xhosa",
+   "Egyptian Arabic",
+   "Moroccan Arabic"
+  ],
+  "languages_clean": [
+   "isiZulu",
+   "isiXhosa",
+   "Egyptian Arabic",
+   "Moroccan Arabic"
+  ],
+  "iso": [
+   "zul",
+   "xho",
+   "arz",
+   "ary"
+  ],
+  "countries": [
+   "South Africa",
+   "Egypt",
+   "Morocco"
+  ],
+  "country_codes": [
+   "ZA",
+   "EG",
+   "MA"
+  ],
+  "regions": [
+   "North Africa",
+   "Southern Africa"
+  ],
+  "hours": null,
+  "hours_num": null,
+  "speakers": null,
+  "recording_type": "conversational",
+  "quality": "Studio (44.1–48 kHz)",
+  "labelled": "Unstated",
+  "domain": "Conversational",
+  "licence": "Basis Data License 1.0 (custom)",
+  "licence_class": "Other",
+  "commercial": "Yes",
+  "access": "Request",
+  "host": "HuggingFace",
+  "url": "https://huggingface.co/datasets/basis-ai/basis-conversations-1500",
+  "hf_repo": "basis-ai/basis-conversations-1500",
+  "year": "2026",
+  "notes": "Synchronous separate speaker tracks, 48 kHz. Zulu 7.6 h from 39 speakers and 10 conversations; Xhosa 10.5 h from 51 speakers. Global English 174.4 h (not specifically African accents); global Arabic 279.2 h includes Egyptian and Moroccan locales. African total not verified. Machine transcripts are noisy and not recommended by the publisher for direct training; Zulu was not human-annotated. Gated custom license; no impersonation of specific people or source redistribution. Obtain compliant permissions and independently annotate.",
+  "unverified_size": false,
+  "language_tags": [
+   "zul",
+   "xho",
+   "arz",
+   "ary"
+  ],
+  "language_codes": [
+   "zul",
+   "xho",
+   "arz",
+   "ary"
+  ]
+ },
+ {
+  "id": "hypa-fleurs",
+  "name": "Hypa_Fleurs",
+  "task": "ASR+TTS",
+  "variety": "Indigenous",
+  "languages": [
+   "Igbo",
+   "Yoruba",
+   "Hausa"
+  ],
+  "languages_clean": [
+   "Igbo",
+   "Yoruba",
+   "Hausa"
+  ],
+  "iso": [
+   "ibo",
+   "yor",
+   "hau"
+  ],
+  "countries": [
+   "Nigeria"
+  ],
+  "country_codes": [
+   "NG"
+  ],
+  "regions": [
+   "West Africa"
+  ],
+  "hours": null,
+  "hours_num": null,
+  "speakers": null,
+  "recording_type": "mixed",
+  "quality": "Unstated",
+  "labelled": "Transcribed",
+  "domain": "General / unstated",
+  "licence": "Unstated",
+  "licence_class": "Unstated",
+  "commercial": "Unstated",
+  "access": "Unclear",
+  "host": "HuggingFace",
+  "url": "https://huggingface.co/datasets/hypaai/Hypa_Fleurs",
+  "hf_repo": "hypaai/Hypa_Fleurs",
+  "year": "2025",
+  "notes": "Source describes paired African-language speech and translations of English FLEURS prompts, with speaker metadata. Listed languages are examples from the card. Exact release license, speaker consent, and independent rights in audio not verified; no training clearance. FLEURS text overlap must be preserved; v2 is a related release.",
+  "unverified_size": false,
+  "language_tags": [
+   "ibo",
+   "yor",
+   "hau"
+  ],
+  "language_codes": [
+   "ibo",
+   "yor",
+   "hau"
+  ]
+ },
+ {
+  "id": "benyo-s2st-corpus-1",
+  "name": "BENYO-S2ST-Corpus-1",
+  "task": "ASR+TTS",
+  "variety": "Indigenous",
+  "languages": [
+   "English",
+   "Yoruba"
+  ],
+  "languages_clean": [
+   "English",
+   "Yoruba"
+  ],
+  "iso": [
+   "eng",
+   "yor"
+  ],
+  "countries": [
+   "Nigeria"
+  ],
+  "country_codes": [
+   "NG"
+  ],
+  "regions": [
+   "West Africa"
+  ],
+  "hours": null,
+  "hours_num": null,
+  "speakers": null,
+  "recording_type": "mixed",
+  "quality": "Unstated",
+  "labelled": "Transcribed",
+  "domain": "General / unstated",
+  "licence": "Apache-2.0 claimed in repository metadata; upstream rights unverified",
+  "licence_class": "Other",
+  "commercial": "Unstated",
+  "access": "Request",
+  "host": "HuggingFace",
+  "url": "https://huggingface.co/datasets/aspmirlab/BENYO-S2ST-Corpus-1",
+  "hf_repo": "aspmirlab/BENYO-S2ST-Corpus-1",
+  "year": "2025",
+  "notes": "English-to-Yoruba speech-to-speech translation corpus, 12,032 samples per language, partly assembled with nonparallel and augmented/synthetic audio. Gated release. Verify all upstream rights and generated-audio terms before training; preserve provenance and distinguish genuine speech from synthetic. Duration not verified.",
+  "unverified_size": false,
+  "language_tags": [
+   "eng",
+   "yor"
+  ],
+  "language_codes": [
+   "eng",
+   "yor"
+  ]
+ },
+ {
+  "id": "mozilla-common-voice-v28-zulu",
+  "name": "Common Voice Scripted Speech v28.0 — isiZulu",
+  "task": "ASR",
+  "variety": "Indigenous",
+  "languages": [
+   "isiZulu"
+  ],
+  "languages_clean": [
+   "isiZulu"
+  ],
+  "iso": [
+   "zul"
+  ],
+  "countries": [
+   "South Africa"
+  ],
+  "country_codes": [
+   "ZA"
+  ],
+  "regions": [
+   "Southern Africa"
+  ],
+  "hours": null,
+  "hours_num": null,
+  "speakers": "14",
+  "recording_type": "read",
+  "quality": "Crowdsourced / web",
+  "labelled": "Transcribed",
+  "domain": "Read / prompted",
+  "licence": "CC0 + Mozilla Data Collective dataset access terms",
+  "licence_class": "Other",
+  "commercial": "Unstated",
+  "access": "Request",
+  "host": "Mozilla Data Collective",
+  "url": "https://mozilladatacollective.com/datasets/cmxnc3kil006o07mjd5p65vn1",
+  "hf_repo": null,
+  "year": "2026",
+  "notes": "Version cv-corpus-28.0-2026-12-04, released December 14. 293 clips, 0.46 total hours and 0.04 validated hours, 14 speakers, 21 train and 9 test clips, 10.31 MB. Historical releases overlap; this row adds no additional nominal hours. Terms prohibit cloning or imitating speakers, identifying them, rehosting or resharing audio. Treat as ASR only and verify terms and exact files before acquisition.",
+  "unverified_size": false,
+  "language_tags": [
+   "zul"
+  ],
+  "language_codes": [
+   "zul"
   ]
  }
 ]
