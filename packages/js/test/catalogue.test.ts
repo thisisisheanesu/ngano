@@ -9,8 +9,8 @@ const catalogue = new Catalogue();
 
 describe("bundled snapshot", () => {
   it("works with no network at all", () => {
-    expect(SNAPSHOT_SIZE).toBe(611);
-    expect(catalogue.records).toHaveLength(611);
+    expect(SNAPSHOT_SIZE).toBe(617);
+    expect(catalogue.records).toHaveLength(617);
     expect(catalogue.records[0]?.id).toBeTruthy();
   });
 
@@ -60,13 +60,13 @@ describe("filters", () => {
 
   it("treats commercial true as exactly Yes", () => {
     const results = catalogue.datasets({ commercial: true });
-    expect(results.length).toBe(204);
+    expect(results.length).toBe(207);
     expect(results.every((dataset) => dataset.commercial === "Yes")).toBe(true);
   });
 
   it("widens to purchasable datasets when asked", () => {
     const results = catalogue.datasets({ commercial: true, includePurchasable: true });
-    expect(results.length).toBe(204 + 36);
+    expect(results.length).toBe(207 + 36);
     expect(
       results.every((dataset) =>
         ["Yes", "Yes, if purchased"].includes(dataset.commercial ?? ""),
@@ -150,12 +150,12 @@ describe("aggregates", () => {
 
   it("counts datasets, languages, countries and repos", () => {
     const stats = catalogue.stats();
-    expect(stats.datasets).toBe(611);
-    expect(stats.hfRepos).toBe(283);
+    expect(stats.datasets).toBe(617);
+    expect(stats.hfRepos).toBe(289);
     expect(stats.languages).toBeGreaterThan(100);
     expect(stats.countries).toBeGreaterThan(40);
-    expect(Object.values(stats.byTask).reduce((a, b) => a + b, 0)).toBe(611);
-    expect(stats.byCommercial["Yes"]).toBe(204);
+    expect(Object.values(stats.byTask).reduce((a, b) => a + b, 0)).toBe(617);
+    expect(stats.byCommercial["Yes"]).toBe(207);
   });
 
   it("summarises countries, joined with the reference data", () => {
@@ -225,7 +225,7 @@ describe("search", () => {
   });
 
   it("returns everything for an empty query", () => {
-    expect(catalogue.search("   ")).toHaveLength(611);
+    expect(catalogue.search("   ")).toHaveLength(617);
   });
 
   it("can be combined with a filter", () => {

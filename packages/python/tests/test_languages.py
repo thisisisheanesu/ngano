@@ -290,7 +290,7 @@ def test_from_mapping_accepts_the_language_parameters() -> None:
 def test_language_records_are_keyed_on_tags_and_reproduce_the_data_file() -> None:
     cat = Catalogue()
     languages = cat.languages()
-    assert len(languages) == 315
+    assert len(languages) == 314
     by_tag = {language.tag: language for language in languages}
     shona = by_tag["sna"]
     assert shona.name == "Shona"

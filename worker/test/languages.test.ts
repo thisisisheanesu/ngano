@@ -24,7 +24,7 @@ describe('the ISO 639-3 registry', () => {
   });
 
   it('gives every language entry a slug that is its tag lowercased', () => {
-    expect(languages.length).toBe(Object.keys(registry.codes).length);
+    expect(new Set(languages.map((language) => language.tag))).toEqual(new Set(datasets.flatMap((dataset) => dataset.language_tags)));
     for (const l of languages) {
       expect(l.slug, l.tag).toBe(l.tag.toLowerCase());
       expect(registry.codes[l.tag], l.tag).toBeDefined();

@@ -4,13 +4,13 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
 {
   "by_access": [
     {
-      "datasets": 441,
-      "hours": 72106.4,
+      "datasets": 439,
+      "hours": 68911.1,
       "value": "Open",
     },
     {
-      "datasets": 87,
-      "hours": 21553.5,
+      "datasets": 94,
+      "hours": 21854.2,
       "value": "Request",
     },
     {
@@ -23,16 +23,21 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
       "hours": 4680.5,
       "value": "Paid",
     },
+    {
+      "datasets": 1,
+      "hours": 0,
+      "value": "Unclear",
+    },
   ],
   "by_commercial": [
     {
-      "datasets": 253,
+      "datasets": 256,
       "hours": 19957.6,
       "value": "Unstated",
     },
     {
-      "datasets": 204,
-      "hours": 59824.5,
+      "datasets": 207,
+      "hours": 56929.9,
       "value": "Yes",
     },
     {
@@ -48,18 +53,18 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
   ],
   "by_domain": [
     {
-      "datasets": 310,
-      "hours": 48096.2,
+      "datasets": 312,
+      "hours": 46782.2,
       "value": "General / unstated",
     },
     {
-      "datasets": 99,
-      "hours": 23883.7,
+      "datasets": 101,
+      "hours": 22413.4,
       "value": "Read / prompted",
     },
     {
       "datasets": 64,
-      "hours": 13045.9,
+      "hours": 12885.9,
       "value": "Religious / scripture",
     },
     {
@@ -73,8 +78,8 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
       "value": "Call centre / telephony",
     },
     {
-      "datasets": 20,
-      "hours": 775.1,
+      "datasets": 22,
+      "hours": 824.8,
       "value": "Conversational",
     },
     {
@@ -100,8 +105,8 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
   ],
   "by_labelled": [
     {
-      "datasets": 453,
-      "hours": 89322.1,
+      "datasets": 456,
+      "hours": 86126.8,
       "value": "Transcribed",
     },
     {
@@ -110,20 +115,20 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
       "value": "Unlabelled",
     },
     {
-      "datasets": 40,
-      "hours": 14.7,
+      "datasets": 43,
+      "hours": 315.4,
       "value": "Unstated",
     },
   ],
   "by_licence_class": [
     {
-      "datasets": 252,
+      "datasets": 253,
       "hours": 19957.6,
       "value": "Unstated",
     },
     {
-      "datasets": 131,
-      "hours": 50091.3,
+      "datasets": 130,
+      "hours": 44876.3,
       "value": "Attribution (CC-BY)",
     },
     {
@@ -138,13 +143,13 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
     },
     {
       "datasets": 28,
-      "hours": 13058.7,
-      "value": "NonCommercial + NoDerivatives",
+      "hours": 2583.5,
+      "value": "Attribution + ShareAlike",
     },
     {
-      "datasets": 27,
-      "hours": 563.8,
-      "value": "Attribution + ShareAlike",
+      "datasets": 28,
+      "hours": 13058.7,
+      "value": "NonCommercial + NoDerivatives",
     },
     {
       "datasets": 25,
@@ -162,6 +167,11 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
       "value": "Permissive (MIT / Apache)",
     },
     {
+      "datasets": 6,
+      "hours": 300.7,
+      "value": "Other",
+    },
+    {
       "datasets": 5,
       "hours": 0,
       "value": "Open (unspecified)",
@@ -171,21 +181,16 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
       "hours": 7.9,
       "value": "Restricted (NOODL)",
     },
-    {
-      "datasets": 1,
-      "hours": 0,
-      "value": "Other",
-    },
   ],
   "by_quality": [
     {
-      "datasets": 373,
-      "hours": 68248.3,
+      "datasets": 375,
+      "hours": 64283.3,
       "value": "Unstated",
     },
     {
-      "datasets": 76,
-      "hours": 6938.4,
+      "datasets": 79,
+      "hours": 8008.8,
       "value": "Studio (44.1–48 kHz)",
     },
     {
@@ -194,7 +199,7 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
       "value": "Broadcast",
     },
     {
-      "datasets": 48,
+      "datasets": 49,
       "hours": 15902.2,
       "value": "Crowdsourced / web",
     },
@@ -211,33 +216,33 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
   ],
   "by_region": [
     {
-      "datasets": 208,
-      "hours": 37673.6,
+      "datasets": 209,
+      "hours": 35503.5,
       "value": "West Africa",
     },
     {
-      "datasets": 134,
-      "hours": 15233.2,
+      "datasets": 137,
+      "hours": 14593.7,
       "value": "Southern Africa",
     },
     {
       "datasets": 102,
-      "hours": 19914.3,
+      "hours": 19874.3,
       "value": "East Africa",
     },
     {
-      "datasets": 73,
+      "datasets": 74,
       "hours": 10587.7,
       "value": "North Africa",
     },
     {
       "datasets": 59,
-      "hours": 3454,
+      "hours": 3362,
       "value": "Central Africa",
     },
     {
       "datasets": 59,
-      "hours": 9324,
+      "hours": 9633.9,
       "value": "Horn of Africa",
     },
     {
@@ -249,7 +254,7 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
   "by_task": [
     {
       "datasets": 346,
-      "hours": 70260.2,
+      "hours": 69957.2,
       "value": "ASR",
     },
     {
@@ -258,30 +263,30 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
       "value": "Raw source",
     },
     {
-      "datasets": 63,
-      "hours": 24052.6,
+      "datasets": 67,
+      "hours": 21632.9,
       "value": "ASR+TTS",
     },
     {
-      "datasets": 60,
-      "hours": 238.1,
+      "datasets": 61,
+      "hours": 66.1,
       "value": "TTS",
     },
     {
-      "datasets": 57,
+      "datasets": 58,
       "hours": 5023.7,
       "value": "Other",
     },
   ],
   "by_variety": [
     {
-      "datasets": 486,
-      "hours": 101890.4,
+      "datasets": 492,
+      "hours": 99035.8,
       "value": "Indigenous",
     },
     {
       "datasets": 64,
-      "hours": 1838.3,
+      "hours": 1798.3,
       "value": "Accented foreign",
     },
     {
@@ -296,12 +301,12 @@ exports[`GET /api/v1/stats > matches the snapshot 1`] = `
     },
   ],
   "countries": 57,
-  "datasets": 611,
-  "hours": 110749.9,
-  "hours_commercial": 64505,
-  "hours_open": 72106.4,
-  "language_codes": 289,
-  "languages": 315,
+  "datasets": 617,
+  "hours": 107855.3,
+  "hours_commercial": 61610.4,
+  "hours_open": 68911.1,
+  "language_codes": 288,
+  "languages": 314,
   "unverified_excluded": 3,
 }
 `;
